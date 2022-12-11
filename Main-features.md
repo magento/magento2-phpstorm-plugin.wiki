@@ -224,7 +224,7 @@ Added context action for the `layout.xml` file generation
 
 ### Indexer XML file
 
-Added context action for the `indexer.xml` file generation
+Context action for the `indexer.xml` file generation
 
 ![](./images/4-3-0/15-indexer.gif)
 
@@ -276,11 +276,11 @@ Added context action for the `indexer.xml` file generation
 
 ![](./images/4-4-0/new-product-attribute.gif)
 
-### Code generation of Readme file
+### Readme file
 
 ![](./images/4-4-0/readme.gif)
 
-### Code generation of GraphQl schema file
+### GraphQl schema file
 
 ![](./images/4-4-0/graphql.gif)
 
