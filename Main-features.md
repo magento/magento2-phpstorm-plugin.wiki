@@ -7,77 +7,77 @@ To use this functionality you need to right-click on the module directory (some 
 
 New Magento 2 modules can be created from the context menu or by pressing Ctrl(⌘)+N.
 
-![](https://raw.githubusercontent.com/wiki/magento/magento2-phpstorm-plugin/images/1-0-0/1-new-module.gif)
+![](./images/1-0-0/1-new-module.gif)
 
 ### New module as a separate project
 
 This should be useful for extension developers. When the project is created, the IDE suggests selecting the PHP version and suggests including the Magento source code to PHP including paths.
 
-![](https://raw.githubusercontent.com/wiki/magento/magento2-phpstorm-plugin/images/1-0-0/2-new-module-project.gif)
+![](./images/1-0-0/2-new-module-project.gif)
 
 ### Plugin for a class public method
 
 The action creates a plugin class method along with a plugin declaration record in di.xml in the scope of the specified module and area; a plugin class and di.xml are created if needed.
 
-![](https://raw.githubusercontent.com/wiki/magento/magento2-phpstorm-plugin/images/1-0-0/3-create-a-plugin.gif)
+![](./images/1-0-0/3-create-a-plugin.gif)
 
 ### Reference
  
 The action creates a class along with a preference declaration record in di.xml in the scope of the specified module and area.
 
-![](https://raw.githubusercontent.com/wiki/magento/magento2-phpstorm-plugin/images/1-0-0/4-overide-class-by-prefference.gif)
+![](./images/1-0-0/4-overide-class-by-prefference.gif)
  
 ### Observer
 
 New observers can be created from the context menu. Just right-click on the event name and specify the module, area, and observer name.
 
-![](https://raw.githubusercontent.com/wiki/magento/magento2-phpstorm-plugin/images/1-0-0/6-observer.gif)
+![](./images/1-0-0/6-observer.gif)
 
 ### Block
 
-![](https://raw.githubusercontent.com/wiki/magento/magento2-phpstorm-plugin/images/1-0-0/7-block.gif)
+![](./images/1-0-0/7-block.gif)
 
 ### View Model (class)
 
-![](https://raw.githubusercontent.com/wiki/magento/magento2-phpstorm-plugin/images/1-0-0/8-view-model.gif)
+![](./images/1-0-0/8-view-model.gif)
 
 ### GraphQL Resolver
 
-![](https://raw.githubusercontent.com/wiki/magento/magento2-phpstorm-plugin/images/1-0-0/9-resolver.gif)
+![](./images/1-0-0/9-resolver.gif)
 
 ### CLI command
 
-![](https://raw.githubusercontent.com/wiki/magento/magento2-phpstorm-plugin/images/1-0-1/1-cli-command.gif)
+![](./images/1-0-1/1-cli-command.gif)
 
 ### CRON group
 
-![](https://raw.githubusercontent.com/wiki/magento/magento2-phpstorm-plugin/images/1-0-1/2-cron-group.gif)
+![](./images/1-0-1/2-cron-group.gif)
 
 ### Controller
 
-![](https://raw.githubusercontent.com/wiki/magento/magento2-phpstorm-plugin/images/1-0-1/3-controller-generation.gif)
+![](./images/1-0-1/3-controller-generation.gif)
 
 ### CRON job
 
-![](https://raw.githubusercontent.com/wiki/magento/magento2-phpstorm-plugin/images/1-0-1/5-cron-job.gif)
+![](./images/1-0-1/5-cron-job.gif)
 
 ### View Model with layout declaration
 
 The action for adding a view model to a block and a reference block from the context menu.
 
-![](https://raw.githubusercontent.com/wiki/magento/magento2-phpstorm-plugin/images/2-0-0/inject-view-model-min.gif)
+![](./images/2-0-0/inject-view-model-min.gif)
 
 ### Override in Theme action
 
 The action for copying a view file to the appropriate place in a custom place.
 
-![](https://raw.githubusercontent.com/wiki/magento/magento2-phpstorm-plugin/images/2-0-0/overide-in-theme.gif)
+![](./images/2-0-0/overide-in-theme.gif)
 
 ### UI Component Grid
 
 The action for creating a UI Component Grid (Listing).
 
-![](https://raw.githubusercontent.com/wiki/magento/magento2-phpstorm-plugin/images/2-0-0/1_grid.jpg)
+![](./images/2-0-0/1_grid.jpg)
 
 Action creates the following files:
 * Action Controller PHP Class
@@ -89,16 +89,16 @@ Action creates the following files:
 * UI component file
 
 Example of filling out the form:
-![](https://raw.githubusercontent.com/wiki/magento/magento2-phpstorm-plugin/images/2-0-0/2_grid.jpg)
+![](./images/2-0-0/2_grid.jpg)
 
 Result:
-![](https://raw.githubusercontent.com/wiki/magento/magento2-phpstorm-plugin/images/2-0-0/3_grid.jpg)
+![](./images/2-0-0/3_grid.jpg)
 
 ### UI Component Form
 
 The action for creating a UI Component Form.
 
-![](https://raw.githubusercontent.com/wiki/magento/magento2-phpstorm-plugin/images/2-0-0/1_form.jpg)
+![](./images/2-0-0/1_form.jpg)
 
 Action creates the following files:
 * Buttons PHP Classes
@@ -111,10 +111,10 @@ Action creates the following files:
 * UI component file
 
 Example of filling out the form:
-![](https://raw.githubusercontent.com/wiki/magento/magento2-phpstorm-plugin/images/2-0-0/2_form.jpg)
+![](./images/2-0-0/2_form.jpg)
 
 Result:
-![](https://raw.githubusercontent.com/wiki/magento/magento2-phpstorm-plugin/images/2-0-0/3_form.jpg)
+![](./images/2-0-0/3_form.jpg)
 
 
 ### Magento Entity (CRUD)
@@ -125,56 +125,56 @@ The action for adding the whole infrastructure for CRUD.
 
 * Create a new module e.g. `Vendor_MyModule`.
 
-![](https://raw.githubusercontent.com/wiki/magento/magento2-phpstorm-plugin/images/3-2-0/entity/1product.png)
+![](./images/3-2-0/entity/1product.png)
 
 * Open the context menu (right-click to the module directory).
 Click to `New -> Module File -> Magento 2 Entity`.
 
-![](https://raw.githubusercontent.com/wiki/magento/magento2-phpstorm-plugin/images/3-2-0/entity/2contextmenu.png)
+![](./images/3-2-0/entity/2contextmenu.png)
 
 * Specify the Entity Name, DB table name, and ID field name. Select the `Create Admin UI Components` checkbox.
 
-![](https://raw.githubusercontent.com/wiki/magento/magento2-phpstorm-plugin/images/3-2-0/entity/3generaltab.png)
+![](./images/3-2-0/entity/3generaltab.png)
 
 * Go to the `Admin UI Components` tab. Check whether all inputs are filled correctly.
 
-![](https://raw.githubusercontent.com/wiki/magento/magento2-phpstorm-plugin/images/3-2-0/entity/4uicomponentstab.png)
+![](./images/3-2-0/entity/4uicomponentstab.png)
 
 * Go to the `ACL` tab. Check inputs here as well.
 
-![](https://raw.githubusercontent.com/wiki/magento/magento2-phpstorm-plugin/images/3-2-0/entity/5acltab.png)
+![](./images/3-2-0/entity/5acltab.png)
 
 * Go to the `Menu` tab. Chose the correct parent menu and specify the sort order.
 
-![](https://raw.githubusercontent.com/wiki/magento/magento2-phpstorm-plugin/images/3-2-0/entity/6menutab.png)
+![](./images/3-2-0/entity/6menutab.png)
 
 * Go to the `Properties` tab. Add needed properties (Entity ID added by default).
 
-![](https://raw.githubusercontent.com/wiki/magento/magento2-phpstorm-plugin/images/3-2-0/entity/7propertiestab.png)
+![](./images/3-2-0/entity/7propertiestab.png)
 
 * Click the `Ok` button to get all files generated.
 
-![](https://raw.githubusercontent.com/wiki/magento/magento2-phpstorm-plugin/images/3-2-0/entity/8modulestructure.png)
+![](./images/3-2-0/entity/8modulestructure.png)
 
 * Check files (e.g data interface)
 
-![](https://raw.githubusercontent.com/wiki/magento/magento2-phpstorm-plugin/images/3-2-0/entity/9datainterface.png)
+![](./images/3-2-0/entity/9datainterface.png)
 
 * Run `php bin/magento setup:upgrade`. A new menu item should be accessible in the admin panel.
   
-![](https://raw.githubusercontent.com/wiki/magento/magento2-phpstorm-plugin/images/3-2-0/entity/10menu.png)
+![](./images/3-2-0/entity/10menu.png)
 
 * Click on the menu item to get to the newly added listing.
 
-![](https://raw.githubusercontent.com/wiki/magento/magento2-phpstorm-plugin/images/3-2-0/entity/11listing.png)
+![](./images/3-2-0/entity/11listing.png)
 
 * Click on the `Add New` button to get to the create/edit form.
 
-![](https://raw.githubusercontent.com/wiki/magento/magento2-phpstorm-plugin/images/3-2-0/entity/12form.png)
+![](./images/3-2-0/entity/12form.png)
 
 * Specify data and save the entity
 
-![](https://raw.githubusercontent.com/wiki/magento/magento2-phpstorm-plugin/images/3-2-0/entity/12save.png)
+![](./images/3-2-0/entity/12save.png)
 
 Your entity is ready for extension. Enjoy!
 
@@ -182,7 +182,7 @@ Your entity is ready for extension. Enjoy!
 
 The action for adding Email Template files from the context menu.
 
-![](https://raw.githubusercontent.com/wiki/magento/magento2-phpstorm-plugin/images/3-2-0/1template-min.gif)
+![](./images/3-2-0/1template-min.gif)
 
 ### Web API declaration
 
@@ -288,7 +288,7 @@ Context action for the `indexer.xml` file generation
 
 New plugin methods can be created from the context menu (generate...) or by pressing Ctrl(⌘)+N.
 
-![](https://raw.githubusercontent.com/wiki/magento/magento2-phpstorm-plugin/images/1-0-0/10-in-editor-plugin.gif)
+![](./images/1-0-0/10-in-editor-plugin.gif)
 
 ## Inspections
 
@@ -303,49 +303,49 @@ Inspection highlights the following cases:
 * Incompatible parameter
 * Redundant parameter
 
-![](https://raw.githubusercontent.com/wiki/magento/magento2-phpstorm-plugin/images/1-0-0/11-plugin-inspection.gif)
+![](./images/1-0-0/11-plugin-inspection.gif)
 
 ### Plugin duplication inspection in the scope of di.xml
 
 This inspection highlights possible accidental plugin duplication. A Plugin name must be unique. In case if overriding is wanted, the best practice is to disable the original plugin and give a unique name to the current plugin.
 
-![](https://raw.githubusercontent.com/wiki/magento/magento2-phpstorm-plugin/images/1-0-0/12-plugin-duplication-inspection.gif)
+![](./images/1-0-0/12-plugin-duplication-inspection.gif)
 
 ### Observer duplication inspection in the scope of events.xml
 
 Inspection for observer declaration records, similar to plugin inspection.
 
-![](https://raw.githubusercontent.com/wiki/magento/magento2-phpstorm-plugin/images/1-0-0/13-observer-duplication-inspection.gif)
+![](./images/1-0-0/13-observer-duplication-inspection.gif)
 
 ### GraphQL resolver inspection in the scope of PHP class (Requires GraphQLJS plugin)
 
 If a class is configured in `schema.GraphQLs` as a resolver, it should implement one of the resolver interfaces.
 
-![](https://raw.githubusercontent.com/wiki/magento/magento2-phpstorm-plugin/images/1-0-0/14-resolver-inspection.gif) 
+![](./images/1-0-0/14-resolver-inspection.gif) 
 
 ### Cacheable false in the scope of the default layout
 
 This inspection highlights the `cacheable` attribute which is set to be false in default.xml as that can make the whole site uncacheable.
 
-![](https://raw.githubusercontent.com/wiki/magento/magento2-phpstorm-plugin/images/1-0-0/15-cacheable-false-inspection.gif)
+![](./images/1-0-0/15-cacheable-false-inspection.gif)
 
 ### Module declaration in the scope of the module.xml and registration.php
 
 Inspection checks whether the name of the module declared in `app/code` reflect the folder structure.
 
-![](https://raw.githubusercontent.com/wiki/magento/magento2-phpstorm-plugin/images/1-0-1/4-module-declaration-module-xml.gif)
-![](https://raw.githubusercontent.com/wiki/magento/magento2-phpstorm-plugin/images/1-0-1/6-module-declaration-registration-php.gif)
+![](./images/1-0-1/4-module-declaration-module-xml.gif)
+![](./images/1-0-1/6-module-declaration-registration-php.gif)
 
 ### GraphQL resolver in the scope of a schema file
 
 Inspection checks whether resolvers declared in schema implement resolver interfaces.
 
-![](https://raw.githubusercontent.com/wiki/magento/magento2-phpstorm-plugin/images/1-0-1/7-schema-resolver-inspection.gif)
+![](./images/1-0-1/7-schema-resolver-inspection.gif)
 
 ### ACL resource inspection
 Inspection check ACL resource with a unique identifier to have a `title` attribute.
 
-![](https://raw.githubusercontent.com/wiki/magento/magento2-phpstorm-plugin/images/2-0-0/acl-inspection-min.gif)
+![](./images/2-0-0/acl-inspection-min.gif)
 
 ### Web API XML service tag attributes inspections
 
@@ -385,7 +385,7 @@ For an invalid value:
 
 ### Line markers from a Plugin class to a Target class
 
-![](https://raw.githubusercontent.com/wiki/magento/magento2-phpstorm-plugin/images/1-0-0/16-plugin-target-line-markers.gif)
+![](./images/1-0-0/16-plugin-target-line-markers.gif)
 
 ### MFTF support
 
@@ -393,19 +393,19 @@ Support of the most commonly used MFTF XML directives.
 
 * Page URL completion and reference
 
-![](https://raw.githubusercontent.com/wiki/magento/magento2-phpstorm-plugin/images/1-0-0/17-mftf-page.gif)
+![](./images/1-0-0/17-mftf-page.gif)
 
 * Action group completion and reference
 
-![](https://raw.githubusercontent.com/wiki/magento/magento2-phpstorm-plugin/images/1-0-0/18-mftf-action-group.gif)
+![](./images/1-0-0/18-mftf-action-group.gif)
 
 * Test extends attribute completion and reference
 
-![](https://raw.githubusercontent.com/wiki/magento/magento2-phpstorm-plugin/images/1-0-0/19-mftf-test.gif)
+![](./images/1-0-0/19-mftf-test.gif)
 
 * Selector completion and reference
 
-![](https://raw.githubusercontent.com/wiki/magento/magento2-phpstorm-plugin/images/1-0-0/20-mftf-selector.gif)
+![](./images/1-0-0/20-mftf-selector.gif)
 
 ### RequireJS mapping support
 
@@ -413,33 +413,33 @@ The RequireJS configuration file `requirejs-config.js` is commonly used in the d
 
 * Reference on injected argument
 
-![](https://raw.githubusercontent.com/wiki/magento/magento2-phpstorm-plugin/images/1-0-0/21-require-js-reference-js.gif)
+![](./images/1-0-0/21-require-js-reference-js.gif)
 
 * Completion and reference in XML
 
-![](https://raw.githubusercontent.com/wiki/magento/magento2-phpstorm-plugin/images/1-0-0/require-js-reference-xml.gif)
+![](./images/1-0-0/require-js-reference-xml.gif)
 
 ### GraphQL support (Optional, Requires GraphQLJS plugin)
 
 Sometimes, you may need to quickly navigate from GraphQL resolver to schema and vice versa. We added line markers to make that easier. To use this functionality, install the [GraphQLJS plugin](https://plugins.jetbrains.com/plugin/8097-js-GraphQL).
 
-![](https://raw.githubusercontent.com/wiki/magento/magento2-phpstorm-plugin/images/1-0-0/22-graphql-line-marker.gif)
+![](./images/1-0-0/22-graphql-line-marker.gif)
 
 ### PHP class and method reference in the crontab.xml
 
-![](https://raw.githubusercontent.com/wiki/magento/magento2-phpstorm-plugin/images/2-0-0/crontab-min.gif)
+![](./images/2-0-0/crontab-min.gif)
 
 ### Parent menu item reference in the menu.xml
 
-![](https://raw.githubusercontent.com/wiki/magento/magento2-phpstorm-plugin/images/2-0-0/menu.gif)
+![](./images/2-0-0/menu.gif)
 
 ### Disabled observers in `events.xml`.
 
-![](https://raw.githubusercontent.com/wiki/magento/magento2-phpstorm-plugin/images/3-2-0/2disabledobserver-min.gif)
+![](./images/3-2-0/2disabledobserver-min.gif)
 
 ### Line markers from a Test class to a Fixture file (integration and API functional tests)
 
-![](https://raw.githubusercontent.com/wiki/magento/magento2-phpstorm-plugin/images/3-2-0/3fixture-min.gif)
+![](./images/3-2-0/3fixture-min.gif)
 
 ### Code completion for configs
 
