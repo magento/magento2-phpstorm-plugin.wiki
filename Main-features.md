@@ -284,6 +284,18 @@ Context action for the `indexer.xml` file generation
 
 ![](./images/4-4-0/graphql.gif)
 
+### Data Patch
+
+![](./images/5-0-0/1-data-patch.gif)
+
+### Observer and declaration from the context menu
+
+![](./images/5-0-0/2-observer.gif)
+
+### events.xml
+
+![](./images/5-0-0/3-events.gif)
+
 ## In editor generation of Plugin Methods
 
 New plugin methods can be created from the context menu (generate...) or by pressing Ctrl(⌘)+N.
@@ -380,6 +392,10 @@ For an empty value:
 For an invalid value:
 
 ![](./images/4-4-0/virtual-type-2.png)
+
+### Config Scope directory inspection
+
+![](./images/5-0-0/4-scope.png)
 
 ## Reference navigation / Code completion
 
