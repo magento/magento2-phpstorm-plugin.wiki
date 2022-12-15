@@ -43,4 +43,4 @@ Ability to copy Magento Path for JS, PHTML, CSS, and other files.
 ![](./images/4-0-0/copy-js-path.png)
 
 ## Run the Upgrade Compatibility Tool
-[More info about UCT](https://developer.adobe.com/commerce/php/best-practices/phpstorm/run-configuration/)
+### [More info about UCT](https://developer.adobe.com/commerce/php/best-practices/phpstorm/run-configuration/)
