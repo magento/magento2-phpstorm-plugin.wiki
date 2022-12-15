@@ -4,4 +4,4 @@ The PHPStorm plugin is a tool created by the community to optimize routine codin
 
 The PHPStorm plugin includes shortcuts for Functional Testing, Require JS mapping, GraphQL, Plugin declaration inspection, code generation, and many more.
 
-## [More info about features](./Main-features)
+## [More info about features](https://github.com/magento/magento2-phpstorm-plugin/wiki/Main-features)
