@@ -1,3 +1,6 @@
 ## [Home](https://github.com/magento/magento2-phpstorm-plugin/wiki)
 ## [Main Features](https://github.com/magento/magento2-phpstorm-plugin/wiki/Main-features)
+### [Code Generation](https://github.com/magento/magento2-phpstorm-plugin/wiki/Code-generation)
+### [Inspections](https://github.com/magento/magento2-phpstorm-plugin/wiki/Inspections)
+### [Code Completion/Reference Navigation](https://github.com/magento/magento2-phpstorm-plugin/wiki/Code-completion)
 ## [What's new](https://github.com/magento/magento2-phpstorm-plugin/wiki/5.0.0-Release)
