@@ -38,7 +38,7 @@ The RequireJS configuration file `requirejs-config.js` is commonly used in the d
 
 ### GraphQL support (Optional, Requires GraphQLJS plugin)
 
-Sometimes, you may need to quickly navigate from GraphQL resolver to schema and vice versa. We added line markers to make that easier. To use this functionality, install the [GraphQLJS plugin](https://plugins.jetbrains.com/plugin/8097-js-GraphQL).
+Sometimes, you may need to quickly navigate from GraphQL resolver to schema and vice versa. We added line markers to make that easier. To use this functionality, install the [GraphQLJS plugin](https://plugins.jetbrains.com/plugin/8097-graphql).
 
 ![](./images/1-0-0/22-graphql-line-marker.gif)
 
