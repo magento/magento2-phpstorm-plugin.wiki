@@ -64,7 +64,7 @@ You should see Magento-specific capabilities such as module generation, EAV attr
 
 ## Available Magento MCP features
 
-According to the current Alpha build, the Magento MCP integration exposes three main feature groups for AI agents.
+In the current Alpha build, the Magento MCP integration exposes three main feature groups for AI agents.
 
 ### Project and code generation tools
 
