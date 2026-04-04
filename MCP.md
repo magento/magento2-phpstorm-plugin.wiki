@@ -10,6 +10,8 @@ Before starting, make sure your IDE build already includes both `Settings | Tool
 
 Open the plugin page on JetBrains Marketplace, switch to the `Versions` tab, select the `Alpha` channel, and download the latest alpha build.
 
+Direct link: [JetBrains Marketplace Alpha channel](https://plugins.jetbrains.com/plugin/8024-magento-phpstorm/versions/alpha)
+
 ![](./images/mcp/1_alpha.png)
 
 ![](./images/mcp/2_download.png)
