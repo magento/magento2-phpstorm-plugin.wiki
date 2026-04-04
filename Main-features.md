@@ -42,5 +42,11 @@ Ability to copy Magento Path for JS, PHTML, CSS, and other files.
 
 ![](./images/4-0-0/copy-js-path.png)
 
+## MCP integration
+
+Magento-specific IDE tools can be exposed through JetBrains MCP. This functionality is currently available in the plugin Alpha channel.
+
+### [MCP setup guide](https://github.com/magento/magento2-phpstorm-plugin/wiki/MCP)
+
 ## Run the Upgrade Compatibility Tool
 ### [More info about UCT](https://developer.adobe.com/commerce/php/best-practices/phpstorm/run-configuration/)
