@@ -1,4 +1,4 @@
-# Model Context Protocol (MCP) Alpha Build
+# Model Context Protocol (MCP)
 
 The Magento PhpStorm plugin can expose Magento-specific IDE tools through JetBrains MCP. This functionality is currently available only in the plugin Alpha channel.
 
