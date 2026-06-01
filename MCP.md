@@ -48,30 +48,61 @@ You should see Magento-specific capabilities such as module generation, EAV attr
 
 ## Available Magento MCP features
 
-The Magento MCP integration exposes three main feature groups for AI agents.
+The Magento MCP integration exposes project lookup, code generation, CLI environment discovery, and bundled agent skills.
 
 ### Magento CLI environment discovery
 
 The `describe_magento_cli_environment` tool helps the agent detect project-local Magento CLI wrappers before running commands. This is especially useful in setups that expose wrapper scripts such as `bin/magento`, `bin/php`, `bin/composer`, or `bin/n98-magerun2`.
 
-### Project lookup and navigation tools
+The tool checks configured wrapper candidates directly on the filesystem and reports only wrapper scripts that currently exist.
 
-These tools help an agent answer Magento-specific questions about the current project:
+### Project lookup and navigation
 
-- find installed Magento modules with `find_magento_module`
-- inspect DI configuration with `find_di_config_for_class`
-- find plugins intercepting a method with `find_plugins_for_method`
-- find event observers with `find_observers_for_event`
-- locate layout handles, blocks, and containers with `find_layout_entities`
-- locate admin UI components with `find_ui_component`
-- find ACL resources and admin menu declarations with `find_acl_or_menu`
+The `magento_inspect` tool helps an agent answer Magento-specific questions about the current project with a compact three-step flow:
 
-### Project and code generation tools
+1. Call `magento_inspect` with mode `help` to list query types.
+2. Call mode `detailed_schema` with one `queryType` to load only the parameters for that query.
+3. Call mode `query` with `queryType` and `parametersJson` to run the inspection.
 
-These tools can inspect the opened project and generate common Magento scaffolding directly in it:
+Supported query types:
 
-- return the configured Magento root path with `get_magento_root_path`
-- generate modules with `create_magento_module`
-- generate plugins, observers, controllers, CLI commands, blocks, and view models
-- generate CRUD entities with `create_magento_entity_crud`
-- generate product, category, and customer EAV attributes
+- `module`
+- `di_config`
+- `plugins_for_method`
+- `observers_for_event`
+- `layout_entities`
+- `ui_component`
+- `acl_or_menu`
+
+### Project and code generation
+
+The `magento_scaffold` tool can inspect the opened project and generate common Magento scaffolding directly in it with the same three-step flow:
+
+1. Call `magento_scaffold` with mode `help` to list scaffold types.
+2. Call mode `detailed_schema` with one `scaffoldType` to load only the parameters for that scaffold.
+3. Call mode `render` with `scaffoldType` and `parametersJson` to create the files.
+
+Supported scaffold types:
+
+- `module`
+- `plugin`
+- `observer`
+- `entity_crud`
+- `controller`
+- `cli_command`
+- `block`
+- `view_model`
+- `product_eav_attribute`
+- `category_eav_attribute`
+- `customer_eav_attribute`
+
+The `get_magento_root_path` tool remains available when an agent needs the configured Magento root path for a shell command or another tool.
+
+### Bundled agent skills
+
+Magento settings include an `Agent skills` section with buttons for installing or updating bundled skills:
+
+- `magento-scaffold` for code generation workflows.
+- `magento-inspect` for project lookup and analysis workflows.
+
+Skills can be installed into the project skill folder or supported agent-specific skill folders, then customized for project-specific prompts, commands, and delivery conventions.
