@@ -46,6 +46,8 @@ Ability to copy Magento Path for JS, PHTML, CSS, and other files.
 
 Magento-specific IDE tools can be exposed through JetBrains MCP. The integration includes consolidated `magento_scaffold` and `magento_inspect` tools, Magento CLI environment discovery, and bundled agent skills for generation and inspection workflows.
 
+In non-PHP JetBrains IDEs, MCP support is limited to PHP-independent tools such as `get_magento_root_path` and `describe_magento_cli_environment`. PHP-backed scaffold and inspection tools require a PHP-capable IDE.
+
 ### [MCP setup guide](https://github.com/magento/magento2-phpstorm-plugin/wiki/MCP)
 
 ## Run the Upgrade Compatibility Tool

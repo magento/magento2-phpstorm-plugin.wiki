@@ -4,6 +4,8 @@ The Magento PhpStorm plugin can expose Magento-specific IDE tools through JetBra
 
 The screenshots below use Codex as the example MCP client. The same Magento MCP server can also be used from other MCP-compatible agents and clients, such as Junie, Claude Code, Cursor, and similar tools.
 
+Non-PHP JetBrains IDEs are supported with limited Magento MCP capabilities. PHP-independent tools such as `get_magento_root_path` and `describe_magento_cli_environment` are available there, while PHP-backed scaffold and inspection tools require a PHP-capable IDE.
+
 Before starting, make sure your IDE already includes both `Settings | Tools | MCP Server` and `Settings | Tools | AI Assistant | Model Context Protocol (MCP)`.
 
 ## 1. Enable the IDE MCP server
@@ -49,6 +51,8 @@ You should see Magento-specific capabilities such as module generation, EAV attr
 ## Available Magento MCP features
 
 The Magento MCP integration exposes project lookup, code generation, CLI environment discovery, and bundled agent skills.
+
+Feature availability depends on the IDE. PhpStorm and other PHP-capable IDEs expose the full Magento MCP toolset. Non-PHP IDEs expose only PHP-independent tools.
 
 ### Magento CLI environment discovery
 
