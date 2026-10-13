@@ -1,5 +1,11 @@
 ## Reference navigation / Code completion
 
+### PHP completion for Magento, Hyvä, and Magewire
+
+Completion recognizes return types from Hyvä and Magewire view models, factories, checkout forms, evaluation types, and flash messages, as well as Magento validator, message, and unit-test object factories.
+
+Argument suggestions include area codes, filesystem directories, sort directions, SQL condition operators, and store and website scopes.
+
 ### Line markers from a Plugin class to a Target class
 
 ![](./images/1-0-0/16-plugin-target-line-markers.gif)

@@ -63,13 +63,13 @@ New observers can be created from the context menu. Just right-click on the even
 
 ### View Model with layout declaration
 
-The action for adding a view model to a block and a reference block from the context menu.
+Add a view model to a block or reference block from the context menu in editable Magento directories. For vendor code, first use **Mark Directory As Magento Code Root** on the directory.
 
 ![](./images/2-0-0/inject-view-model-min.gif)
 
 ### Override in Theme action
 
-The action for copying a view file to the appropriate place in a custom place.
+Copy a view file to the appropriate location in a project theme. Module email templates can also be overridden in a selected theme, preserving nested email paths, in both PhpStorm and WebStorm.
 
 ![](./images/2-0-0/overide-in-theme.gif)
 

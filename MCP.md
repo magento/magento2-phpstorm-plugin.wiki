@@ -4,7 +4,7 @@ The Magento PhpStorm plugin can expose Magento-specific IDE tools through JetBra
 
 The screenshots below use Codex as the example MCP client. The same Magento MCP server can also be used from other MCP-compatible agents and clients, such as Junie, Claude Code, Cursor, and similar tools.
 
-Non-PHP JetBrains IDEs are supported with limited Magento MCP capabilities. PHP-independent tools such as `get_magento_root_path` and `describe_magento_cli_environment` are available there, while PHP-backed scaffold and inspection tools require a PHP-capable IDE.
+Non-PHP JetBrains IDEs are supported with limited Magento MCP capabilities. PHP-independent tools such as `get_magento_root_path` and `describe_magento_cli_environment` are available there, while code generation, inspection, and compatibility analysis tools require a PHP-capable IDE.
 
 Before starting, make sure your IDE already includes both `Settings | Tools | MCP Server` and `Settings | Tools | AI Assistant | Model Context Protocol (MCP)`.
 
@@ -44,13 +44,13 @@ If you use another MCP client such as Junie, Claude Code, or Cursor, use the sam
 
 If the changes are not applied immediately, restart the client. Then ask the assistant whether Magento tools are available in the current session.
 
-You should see Magento-specific capabilities such as module generation, EAV attribute generation, layout and DI lookups, and Magento CLI environment helpers.
+You should see Magento-specific capabilities such as module generation, EAV attribute generation, layout and DI lookups, upgrade compatibility checks, and Magento CLI environment helpers.
 
 ![](./images/mcp/9_verify_prompt.png)
 
 ## Available Magento MCP features
 
-The Magento MCP integration exposes project lookup, code generation, CLI environment discovery, and bundled agent skills.
+The Magento MCP integration provides project lookup, code generation, upgrade compatibility checks, CLI environment discovery, and bundled agent skills.
 
 Feature availability depends on the IDE. PhpStorm and other PHP-capable IDEs expose the full Magento MCP toolset. Non-PHP IDEs expose only PHP-independent tools.
 
@@ -102,11 +102,27 @@ Supported scaffold types:
 
 The `get_magento_root_path` tool remains available when an agent needs the configured Magento root path for a shell command or another tool.
 
+### Upgrade compatibility checks
+
+Since 2026.3.3, `magento_compatibility` lets your assistant run the built-in Upgrade Compatibility Tool (UCT) on a module, directory, or individual PHP/XML file, including supported PHTML/HTML templates. No separate UCT installation is needed. Enable Magento support and wait for IDE indexing to finish before scanning.
+
+Try asking:
+
+> Check Vendor_Module for compatibility with the next Magento feature release. Show new upgrade issues with file locations.
+
+> Check app/code/Vendor/Module for compatibility with Magento 2.4.8, including issues already present in my current version.
+
+The assistant can discover target versions, check available compatibility data, and download missing release data before scanning. Scans run in the background; you can ask for progress or cancel them. Results include severity, an explanation, and file and line locations. The assistant should retrieve all result pages before summarizing.
+
+By default, the upgrade workflow focuses on issues introduced by the upgrade. Specify a target version when needed, or ask to include existing issues.
+
+Checks cover the built-in PHP/XML rules and available Magento compatibility data; a clean report does not replace upgrade testing.
+
 ### Bundled agent skills
 
 Magento settings include an `Agent skills` section with buttons for installing or updating bundled skills:
 
 - `magento-scaffold` for code generation workflows.
-- `magento-inspect` for project lookup and analysis workflows.
+- `magento-inspect` for project lookup and compatibility analysis, including target coverage checks, scan progress, and complete results. Update this skill in Magento settings to get the new workflows.
 
 Skills can be installed into the project skill folder or supported agent-specific skill folders, then customized for project-specific prompts, commands, and delivery conventions.

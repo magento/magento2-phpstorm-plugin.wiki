@@ -4,4 +4,4 @@
 ### [Inspections](https://github.com/magento/magento2-phpstorm-plugin/wiki/Inspections)
 ### [Code Completion/Reference Navigation](https://github.com/magento/magento2-phpstorm-plugin/wiki/Code-completion)
 ### [MCP](https://github.com/magento/magento2-phpstorm-plugin/wiki/MCP)
-## [What's new](https://github.com/magento/magento2-phpstorm-plugin/wiki/2026.3.0-Release)
+## [What's new](https://github.com/magento/magento2-phpstorm-plugin/wiki/2026.3.3-Release)

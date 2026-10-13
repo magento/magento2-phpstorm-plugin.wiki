@@ -44,11 +44,16 @@ Ability to copy Magento Path for JS, PHTML, CSS, and other files.
 
 ## MCP integration
 
-Magento-specific IDE tools can be exposed through JetBrains MCP. The integration includes consolidated `magento_scaffold` and `magento_inspect` tools, Magento CLI environment discovery, and bundled agent skills for generation and inspection workflows.
+Connect your AI assistant through JetBrains MCP to generate Magento code, inspect project configuration, and check upgrade compatibility with `magento_scaffold`, `magento_inspect`, and `magento_compatibility`. Magento CLI environment discovery and bundled agent skills help the assistant work with your project.
 
-In non-PHP JetBrains IDEs, MCP support is limited to PHP-independent tools such as `get_magento_root_path` and `describe_magento_cli_environment`. PHP-backed scaffold and inspection tools require a PHP-capable IDE.
+In non-PHP JetBrains IDEs, MCP support is limited to PHP-independent tools such as `get_magento_root_path` and `describe_magento_cli_environment`. Code generation, inspection, and compatibility analysis tools require a PHP-capable IDE.
 
 ### [MCP setup guide](https://github.com/magento/magento2-phpstorm-plugin/wiki/MCP)
 
 ## Run the Upgrade Compatibility Tool
+
+Ask your assistant to scan a module or path with the built-in UCT through [MCP](https://github.com/magento/magento2-phpstorm-plugin/wiki/MCP#upgrade-compatibility-checks).
+
+For external UCT runs on large projects, set **PHP memory limit** in the Upgrade Compatibility Tool run configuration, for example `2G`. Leave it empty to use the PHP interpreter's setting.
+
 ### [More info about UCT](https://developer.adobe.com/commerce/php/best-practices/phpstorm/run-configuration/)
