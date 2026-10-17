@@ -1,0 +1,19 @@
+Explore planned improvements for the Magento 2 and Adobe Commerce plugin. Each roadmap describes the problems to solve, proposed priorities, and acceptance criteria. These plans are not a list of released features.
+
+## Adobe Commerce App Builder
+
+Make integrations easier to understand and troubleshoot: navigate between events, webhooks, actions, and handler code; catch configuration mistakes earlier; and simplify reproducing integration failures.
+
+[Explore the App Builder roadmap →](https://github.com/magento/magento2-phpstorm-plugin/wiki/Adobe-Commerce-App-Builder-Roadmap)
+
+## Magento template coverage
+
+See which Luma and Hyvä template expressions and interactions your tests exercise, directly in the editor. Import reports from different tools, map results to the correct theme overrides, and clearly distinguish uncovered code from missing or outdated measurements.
+
+[Explore the template coverage roadmap →](https://github.com/magento/magento2-phpstorm-plugin/wiki/Magento-Template-Coverage-Roadmap)
+
+## Plugin code coverage and quality
+
+Improve the plugin's reliability and maintainability by gathering Java and Kotlin coverage across all test types, publishing CI reports and badges, and reaching at least 95% line coverage. This concerns the plugin's own codebase.
+
+[Explore the code coverage and quality roadmap →](https://github.com/magento/magento2-phpstorm-plugin/wiki/Code-Coverage-and-Quality-Roadmap)
