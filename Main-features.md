@@ -1,3 +1,15 @@
+## Release and security notifications
+
+See recent Magento Open Source, Adobe Commerce, and Mage-OS updates directly in your IDE. Automatic hourly checks and **Tools → Check Magento Updates** keep release notices separate from security alerts, with links to details, a one-day snooze, and recognition of supported local patch configuration.
+
+Available since **2026.3.4** across supported PHP and non-PHP IDEs. **2026.3.4-p1** improves monthly Cloud Patches recognition. Checks cover recent publications and do not verify production deployment.
+
+![Release and security notifications — sample data](https://raw.githubusercontent.com/wiki/magento/magento2-phpstorm-plugin/assets/notifier-notifications.png)
+
+*Actual IDE screenshot using a demonstration project and sample advisories.*
+
+### [Setup, screenshots, and notification guide](https://github.com/magento/magento2-phpstorm-plugin/wiki/Release-and-Security-Notifications)
+
 ## Code generation
 
 Code generation is one of the most wanted features in the Magento community. There is a bunch of existing open-source solutions, however, generating code using the IDE seems to be the most convenient way to go. Therefore several actions were created to help with common Magento 2 customizations. This list will be extended in the future. All templates used for generation can be found and edited in Preferences/Settings | Editor | File and Code Templates.
