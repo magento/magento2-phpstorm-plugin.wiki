@@ -11,3 +11,5 @@
 ## [App Builder Roadmap](https://github.com/magento/magento2-phpstorm-plugin/wiki/Adobe-Commerce-App-Builder-Roadmap)
 
 ## [Code Coverage and Quality Roadmap](https://github.com/magento/magento2-phpstorm-plugin/wiki/Code-Coverage-and-Quality-Roadmap)
+
+## [Magento Template Coverage Roadmap](https://github.com/magento/magento2-phpstorm-plugin/wiki/Magento-Template-Coverage-Roadmap)
