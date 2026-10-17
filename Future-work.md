@@ -6,6 +6,12 @@ Make existing AI-assisted workflows more reliable, and extend them through conti
 
 [Explore the MCP and AI roadmap →](https://github.com/magento/magento2-phpstorm-plugin/wiki/MCP-and-AI-Roadmap)
 
+## Upgrade Compatibility Tool (UCT)
+
+Prioritize trustworthy upgrade findings and reliable analysis, then improve scan scope and method-signature checks. Research GraphQL compatibility after validating concrete needs. The roadmap includes an importance assessment of current issues, evidence gaps, and acceptance criteria.
+
+[Explore the UCT roadmap →](https://github.com/magento/magento2-phpstorm-plugin/wiki/UCT-Roadmap)
+
 ## Adobe Commerce App Builder
 
 Make integrations easier to understand and troubleshoot: navigate between events, webhooks, actions, and handler code; catch configuration mistakes earlier; and simplify reproducing integration failures.
