@@ -5,3 +5,6 @@
 ### [Code Completion/Reference Navigation](https://github.com/magento/magento2-phpstorm-plugin/wiki/Code-completion)
 ### [MCP](https://github.com/magento/magento2-phpstorm-plugin/wiki/MCP)
 ## [What's new](https://github.com/magento/magento2-phpstorm-plugin/wiki/2026.3.3-Release)
+
+
+## [App Builder Roadmap](https://github.com/magento/magento2-phpstorm-plugin/wiki/Adobe-Commerce-App-Builder-Roadmap)
