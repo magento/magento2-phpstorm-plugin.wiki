@@ -1,0 +1,1 @@
+[![Magento 2 and Adobe Commerce — JetBrains IDE Plugin](https://raw.githubusercontent.com/wiki/magento/magento2-phpstorm-plugin/assets/wiki-footer.png)](https://github.com/magento/magento2-phpstorm-plugin)
