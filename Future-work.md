@@ -1,5 +1,11 @@
 Explore planned improvements for the Magento 2 and Adobe Commerce plugin. Each roadmap describes the problems to solve, proposed priorities, and acceptance criteria. These plans are not a list of released features.
 
+## MCP and AI
+
+Make existing AI-assisted workflows more reliable, and extend them through continuous research into real developer problems. New capabilities should be backed by evidence, validated against representative tasks, and judged by better outcomes rather than the number of tools.
+
+[Explore the MCP and AI roadmap →](https://github.com/magento/magento2-phpstorm-plugin/wiki/MCP-and-AI-Roadmap)
+
 ## Adobe Commerce App Builder
 
 Make integrations easier to understand and troubleshoot: navigate between events, webhooks, actions, and handler code; catch configuration mistakes earlier; and simplify reproducing integration failures.
