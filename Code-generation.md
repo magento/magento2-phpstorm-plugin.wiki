@@ -1,6 +1,6 @@
 ## Code generation
 
-Code generation is one of the most wanted features in the Magento community. There is a bunch of existing open-source solutions, however, generating code using the IDE seems to be the most convenient way to go. Therefore several actions were created to help with common Magento 2 customizations. This list will be extended in the future. All templates used for generation can be found and edited in Preferences/Settings | Editor | File and Code Templates.
+Code generation is one of the most wanted features in the Magento community. There is a bunch of existing open-source solutions, however, generating code using the IDE seems to be the most convenient way to go. Therefore several actions were created to help with common Magento 2 customizations. Existing generators remain available; see [Future work](https://github.com/magento/magento2-phpstorm-plugin/wiki/Future-work#strategic-future-directions) for the planned transition to AI-assisted generation beginning in 2028–2029. All templates used for generation can be found and edited in Preferences/Settings | Editor | File and Code Templates.
 To use this functionality you need to right-click on the module directory (some items are available for other dirs) and select a needed item in the context menu.
 
 ### New module

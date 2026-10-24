@@ -1,5 +1,12 @@
 Explore planned improvements for the Magento 2 and Adobe Commerce plugin. Each roadmap describes the problems to solve, proposed priorities, and acceptance criteria. These plans are not a list of released features.
 
+## Strategic future directions
+
+- **AI-assisted generation (2028–2029):** Begin phasing out manual IDE code-generation menus, dialogs, and wizards during 2028–2029 in favor of AI-assisted generation. Keep existing generators maintenance-only until retired, with correctness, security, and compatibility fixes. Keep user-facing documentation clear about available features, planned removals, and migration paths.
+- **PHP-independent Magento module workflow (long term):** Pursue a “PHP-less” workflow for Magento module development using WebStorm plus AI tools such as Codex or Claude Code, without requiring a paid PHP IDE subscription. Here, PHP-less means independence from the IDE’s PHP plugin; Magento still requires a PHP runtime. WebStorm has its own [licensing requirements](https://www.jetbrains.com/help/webstorm/register.html). A workflow with no paid IDE subscription is a separate goal using a free editor or CLI; AI tool costs are separate.
+
+Context: [PR #2765 — manual generator maintenance and PHP-independent, AI-assisted development](https://github.com/magento/magento2-phpstorm-plugin/pull/2765).
+
 ## MCP and AI
 
 Make existing AI-assisted workflows more reliable, and extend them through continuous research into real developer problems. New capabilities should be backed by evidence, validated against representative tasks, and judged by better outcomes rather than the number of tools.
