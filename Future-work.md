@@ -13,6 +13,8 @@ Make existing AI-assisted workflows more reliable, and extend them through conti
 
 [Explore the MCP and AI roadmap →](https://github.com/magento/magento2-phpstorm-plugin/wiki/MCP-and-AI-Roadmap)
 
+Planned: [environment-change diagnostic checklist](https://github.com/magento/magento2-phpstorm-plugin/wiki/MCP-and-AI-Roadmap#planned-environment-change-diagnostics) to establish dependency, database, and Cloud-patch state first during AI bug discovery, before speculative fixes.
+
 ## Upgrade Compatibility Tool (UCT)
 
 Prioritize trustworthy upgrade findings and reliable analysis, then improve scan scope and method-signature checks. Research GraphQL compatibility after validating concrete needs. The roadmap includes an importance assessment of current issues, evidence gaps, and acceptance criteria.
