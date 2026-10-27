@@ -7,6 +7,7 @@ Success means developers complete real tasks with fewer errors, less manual inve
 - [ ] Maintain existing MCP capabilities, assistant guidance, and documentation as the plugin, supported IDEs, and Magento environments evolve.
 - [ ] Prioritize reproducible failures and recurring friction in current workflows before expanding the tool set.
 - [ ] Make results clear and actionable: developers and assistants should understand what was checked or changed, what remains incomplete, and how to recover from a failure.
+- [ ] Add scoped, paginated, structured `magento_inspect` results: [#2776](https://github.com/magento/magento2-phpstorm-plugin/issues/2776).
 - [ ] Verify complete developer workflows in representative projects, including failure and recovery paths. Successful tool invocation alone is not sufficient validation.
 - [ ] Turn confirmed defects into regression coverage, and keep setup instructions and examples aligned with actual behavior.
 
@@ -23,6 +24,38 @@ Success means developers complete real tasks with fewer errors, less manual inve
 - [ ] Review shipped improvements against developer feedback and regression results, and use those findings to guide the next research cycle.
 
 **Desired outcome:** each extension addresses a documented developer problem and has a concrete way to demonstrate that the workflow improved.
+
+## Planned: Magento configuration and dependency analysis
+
+**Status: planned research and implementation candidates; no release commitment.**
+
+Extend Magento-specific analysis through shared IDE and MCP services. Reuse PhpStorm's inspections, quick fixes, call hierarchy, dependency inventory, and existing Magento navigation. These proposals add context and explanations beyond those capabilities.
+
+### Explain configuration overrides
+
+Answer: “Why is this preference, plugin, or observer overridden in this area?”
+
+- [ ] Trace competing declarations, module enablement, ordering evidence, and area-specific overrides with source locations.
+- [ ] Identify an effective winner only when merge rules and available inputs establish it; otherwise explain the ambiguity or missing coverage.
+- [ ] Validate competing modules, global/area overrides, disabled declarations, and incomplete installations. Related: [duplicate XML declaration navigation #191](https://github.com/magento/magento2-phpstorm-plugin/issues/191).
+
+### Explain frontend resolution
+
+Answer: “Which template or JavaScript implementation applies for this area and theme, and why?”
+
+- [ ] Reuse existing RequireJS, mixin, template, and component resolvers; expose candidates and the fallback/override chain through MCP.
+- [ ] Require explicit area/theme context where needed and distinguish static resolution from runtime-dependent behavior.
+- [ ] Validate parent/child themes, module overrides, aliases, mixins, and ambiguous or missing targets. Related: [template override navigation #1172](https://github.com/magento/magento2-phpstorm-plugin/issues/1172).
+
+### Check Magento module dependency consistency
+
+Later priority: connect Composer requirements, Magento module identities, `<sequence>` declarations, and enabled-module configuration.
+
+- [ ] Explain missing required modules and sequencing cycles with the declaration paths that establish each finding.
+- [ ] Keep package requirements distinct from ordering constraints; a sequence entry alone does not establish a required dependency. Report unknown enablement explicitly.
+- [ ] Cover path repositories, disabled/missing modules, valid ordering, cycles, and partial checkouts. Keep checks read-only and share evidence with the environment-change diagnostics below.
+
+**Acceptance across all three:** compare representative workflows with today's IDE tools, return bounded results with source evidence and coverage limits, and validate shared behavior in WebStorm without PHP and in PhpStorm. Keep PHP semantic analysis optional.
 
 ## Planned: environment-change diagnostics
 
