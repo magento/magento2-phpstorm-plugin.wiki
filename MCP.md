@@ -2,11 +2,11 @@
 
 The Magento PhpStorm plugin can expose Magento-specific IDE tools through JetBrains MCP.
 
-The screenshots below use Codex as the example MCP client. The same Magento MCP server can also be used from other MCP-compatible agents and clients, such as Junie, Claude Code, Cursor, and similar tools.
+You can use these tools with Codex, Junie, Claude Code, Cursor, and other MCP-compatible assistants.
 
-Non-PHP JetBrains IDEs are supported with limited Magento MCP capabilities. PHP-independent tools such as `get_magento_root_path` and `describe_magento_cli_environment` are available there, while code generation, inspection, and compatibility analysis tools require a PHP-capable IDE.
+Plugin version 2026.3.5 requires a JetBrains IDE from the 2026.2 line or newer (build 262.8665.265 or later). Install and enable the Magento 2 and Adobe Commerce plugin, open your Magento project, and check its Magento settings. If `Settings | Tools | MCP Server` is missing, make sure the IDE's bundled MCP Server plugin is enabled.
 
-Before starting, make sure your IDE already includes both `Settings | Tools | MCP Server` and `Settings | Tools | AI Assistant | Model Context Protocol (MCP)`.
+In WebStorm and other IDEs without the PHP plugin, your assistant can find modules, DI declarations, observers, layouts, UI components, and ACL and menu entries. CLI environment and magerun discovery are also available. Finding plugins that intercept a particular method, generating Magento code, and running compatibility checks require a PHP-capable IDE.
 
 ## 1. Enable the IDE MCP server
 
@@ -16,35 +16,30 @@ Open `Settings | Tools | MCP Server`, enable `Enable MCP Server`, and confirm th
 
 ## 2. Check exposed Magento tools
 
-Open `Settings | Tools | MCP Server | Exposed Tools` and verify that `MagentoMcpToolset` is enabled.
+Open `Settings | Tools | MCP Server | Exposed Tools` and make sure the Magento tools you need are enabled. Look for tools such as `magento_inspect`, `describe_magento_cli_environment`, and `magento_magerun`. In a PHP-capable IDE, `magento_scaffold` and `magento_compatibility` are also available. Available tools depend on your plugin version and IDE.
 
-![](./images/mcp/5_check_if_tools_are_there.png)
+## 3. Connect your assistant
 
-## 3. Copy the MCP client config
+Choose the setup that matches where you use your assistant:
 
-In `Settings | Tools | MCP Server`, find the `Codex` client entry, open the `Auto-Configure` menu, and click `Copy Config`.
+### External assistant
 
-Codex is used here as the example because the IDE can prepare the client configuration for it automatically.
+For an assistant running outside JetBrains AI Assistant, open `Settings | Tools | MCP Server`. Under `Clients Auto-Configuration`, click `Auto-Configure` for your client, then restart it. If your client is not listed, use `Manual Client Configuration` and follow its instructions for adding an MCP server. See the [JetBrains setup guide](https://www.jetbrains.com/help/phpstorm/mcp-server.html#external-client-setup).
 
-![](./images/mcp/6_copy_config.png)
+### Codex in JetBrains AI Assistant
 
-## 4. Add the server to the MCP client
+1. In `Settings | Tools | MCP Server`, copy the HTTP Stream configuration from `Manual Client Configuration`.
+2. Open `Settings | Tools | AI Assistant | Model Context Protocol (MCP)`, add an HTTP server, and paste the configuration. Click `Apply`.
+3. Open `Settings | Tools | AI Assistant | Agents` and enable `Pass custom MCP servers`.
+4. On the MCP Server settings page, click `Auto-Configure` for Codex, save your settings, and restart the client if needed.
 
-Open `Settings | Tools | AI Assistant | Model Context Protocol (MCP)`, add a new `HTTP` MCP server, and paste the copied JSON configuration.
+For more detail, see [JetBrains' Codex setup instructions](https://www.jetbrains.com/help/ai-assistant/codex-agent.html#enable-use-of-external-tools).
 
-Leave `Automatically enable new and changed MCP servers` enabled, then click `OK`.
-
-![](./images/mcp/7_paste_config.png)
-
-![](./images/mcp/8_click_ok.png)
-
-If you use another MCP client such as Junie, Claude Code, or Cursor, use the same copied server configuration in that client instead of the Codex-specific screen shown here.
-
-## 5. Verify in chat
+## 4. Verify in chat
 
 If the changes are not applied immediately, restart the client. Then ask the assistant whether Magento tools are available in the current session.
 
-You should see Magento-specific capabilities such as module generation, EAV attribute generation, layout and DI lookups, upgrade compatibility checks, and Magento CLI environment helpers.
+You should see Magento-specific capabilities such as layout and DI lookups and Magento CLI environment discovery. The available capabilities depend on your IDE and plugin version. For example, a PHP-capable IDE can also expose code generation and compatibility checks.
 
 ![](./images/mcp/9_verify_prompt.png)
 
@@ -65,14 +60,15 @@ These instructions help your assistant use the plugin's Magento tools consistent
   wrappers, call `describe_magento_cli_environment`. Use the returned project-local
   wrapper invocation and working directory instead of guessing a path or using a
   global binary.
-- For container commands, check required services with the project's status
-  wrapper or Compose wrapper before execution. A detected wrapper does not prove
+- Before executing container commands, check required services with the project's
+  status wrapper or Compose wrapper. A detected wrapper does not prove
   that its runtime is available. Resolve failures within the requested task;
   do not switch to host binaries because a container is stopped.
-- Verify installed n98-magerun commands and options through the available MCP
-  command-discovery tool. If that capability is absent, use the detected wrapper
-  with `list` or a targeted `--help` when execution is needed. A built-in command
-  snapshot or remembered command list is not proof of installed capabilities.
+- Use `magento_magerun` to discover installed n98-magerun commands and their
+  options when available. Do not install tools or start services solely to obtain
+  metadata; report an unavailable runtime. If the MCP tool is absent, use the
+  detected wrapper with `list` or targeted `--help` within the requested scope.
+  A remembered command list is not proof of installed capabilities.
 - Check actual tool status, messages, and command output as well as exit codes.
   Report Docker access, stopped-service, and missing-installation errors
   accurately; do not treat a failed runtime check as a successful command list.
@@ -84,57 +80,37 @@ For detailed inspection and generation workflows, install or update the [bundled
 
 ## Available Magento MCP features
 
-The Magento MCP integration provides project lookup, code generation, upgrade compatibility checks, CLI environment discovery, and bundled agent skills.
-
-Feature availability depends on the IDE. PhpStorm and other PHP-capable IDEs expose the full Magento MCP toolset. Non-PHP IDEs expose only PHP-independent tools.
+Your assistant can help you explore your project, work with CLI tools, generate code, and check upgrade compatibility. The examples below are questions you can ask in chat; you do not need to call MCP tools yourself. Availability depends on your IDE and plugin version.
 
 ### Magento CLI environment discovery
 
-The `describe_magento_cli_environment` tool helps the agent detect project-local Magento CLI wrappers before running commands. This is especially useful in setups that expose wrapper scripts such as `bin/magento`, `bin/php`, `bin/composer`, or `bin/n98-magerun2`.
+Your assistant can find the project's Magento, Composer, PHP, and Docker command wrappers and use the appropriate project environment. This is useful when your Magento installation runs in containers.
 
-The tool checks configured wrapper candidates directly on the filesystem and reports only wrapper scripts that currently exist.
+> How should I run Magento CLI commands in this project?
+
+### n98-magerun2
+
+Since version 2026.3.5, `magento_magerun` helps your assistant discover commands and help for the installed n98-magerun2, including project-specific commands. It can also prepare settings for connecting to magerun's own MCP server; it does not apply those settings or start the server.
+
+> Which magerun commands are available in this project?
+
+> What does the magerun `sys:info` command do?
+
+Command discovery does not install magerun or start stopped services. If the installation or its runtime is unavailable, the assistant can explain what it found.
 
 ### Project lookup and navigation
 
-The `magento_inspect` tool helps an agent answer Magento-specific questions about the current project with a compact three-step flow:
+Your assistant can find modules and Magento configuration, including DI declarations, event observers, layouts, UI components, and ACL and menu entries.
 
-1. Call `magento_inspect` with mode `help` to list query types.
-2. Call mode `detailed_schema` with one `queryType` to load only the parameters for that query.
-3. Call mode `query` with `queryType` and `parametersJson` to run the inspection.
+> Find the observers registered for `sales_order_place_after`.
 
-Supported query types:
-
-- `module`
-- `di_config`
-- `plugins_for_method`
-- `observers_for_event`
-- `layout_entities`
-- `ui_component`
-- `acl_or_menu`
+In a PHP-capable IDE, your assistant can also find plugins that intercept a particular method.
 
 ### Project and code generation
 
-The `magento_scaffold` tool can inspect the opened project and generate common Magento scaffolding directly in it with the same three-step flow:
+In a PHP-capable IDE, your assistant can create modules and common Magento components, including plugins, observers, controllers, CLI commands, blocks, view models, CRUD entities, and EAV attributes.
 
-1. Call `magento_scaffold` with mode `help` to list scaffold types.
-2. Call mode `detailed_schema` with one `scaffoldType` to load only the parameters for that scaffold.
-3. Call mode `render` with `scaffoldType` and `parametersJson` to create the files.
-
-Supported scaffold types:
-
-- `module`
-- `plugin`
-- `observer`
-- `entity_crud`
-- `controller`
-- `cli_command`
-- `block`
-- `view_model`
-- `product_eav_attribute`
-- `category_eav_attribute`
-- `customer_eav_attribute`
-
-The `get_magento_root_path` tool remains available when an agent needs the configured Magento root path for a shell command or another tool.
+> Create a Magento module named `Acme_Example`.
 
 ### Upgrade compatibility checks
 
@@ -157,6 +133,6 @@ Checks cover the built-in PHP/XML rules and available Magento compatibility data
 Magento settings include an `Agent skills` section with buttons for installing or updating bundled skills:
 
 - `magento-scaffold` for code generation workflows.
-- `magento-inspect` for project lookup and compatibility analysis, including target coverage checks, scan progress, and complete results. Update this skill in Magento settings to get the new workflows.
+- `magento-inspect` for project lookup, CLI and magerun discovery, and compatibility analysis. Update this skill in Magento settings to get the latest workflows.
 
 Skills can be installed into the project skill folder or supported agent-specific skill folders, then customized for project-specific prompts, commands, and delivery conventions.
