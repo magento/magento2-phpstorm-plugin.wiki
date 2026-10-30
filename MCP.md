@@ -52,7 +52,7 @@ You should see Magento-specific capabilities such as module generation, EAV attr
 
 For projects using the Magento 2 and Adobe Commerce plugin, merge the following block into the project's `AGENTS.md`. If your assistant uses a different project instructions file, put the block there instead. Configure the MCP connection first; instructions alone do not enable the tools.
 
-This makes MCP discovery an explicit first step, including when a prompt contains a file or script attachment.
+These instructions help your assistant use the plugin's Magento tools consistently. Your open IDE project and the Magento configuration in the plugin settings provide the project context.
 
 ```markdown
 ## Magento and Adobe Commerce MCP
@@ -61,13 +61,10 @@ This makes MCP discovery an explicit first step, including when a prompt contain
   project or run Magento commands. Prefer the relevant MCP tool for supported
   lookups and analysis. Use filesystem or shell inspection when the task is not
   covered; if MCP is unavailable, explain that limitation before falling back.
-- Pass the absolute IDE project directory as `projectPath` whenever known.
-  Keep it distinct from the configured Magento root, which may be nested in `src/`.
 - Before running Magento CLI, PHP, Composer, n98-magerun, or project Docker
   wrappers, call `describe_magento_cli_environment`. Use the returned project-local
   wrapper invocation and working directory instead of guessing a path or using a
-  global binary. Keep Magento source edits under the configured Magento root;
-  valid wrappers can live outside that root.
+  global binary.
 - For container commands, check required services with the project's status
   wrapper or Compose wrapper before execution. A detected wrapper does not prove
   that its runtime is available. Resolve failures within the requested task;
@@ -81,7 +78,7 @@ This makes MCP discovery an explicit first step, including when a prompt contain
   accurately; do not treat a failed runtime check as a successful command list.
 ```
 
-For example, if the IDE project is `/work/shop` and Magento is in `/work/shop/src`, pass `/work/shop` as `projectPath`. If discovery selects `./bin/n98-magerun2` at the project root, run it from `/work/shop`; do not rewrite it to `./src/bin/n98-magerun2`.
+After saving the instructions, try asking your assistant: "Show the magerun commands available in this project."
 
 For detailed inspection and generation workflows, install or update the [bundled agent skills](#bundled-agent-skills).
 
