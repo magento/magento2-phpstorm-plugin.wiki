@@ -84,7 +84,7 @@ Your assistant can help you explore your project, work with CLI tools, generate 
 
 ### Magento CLI environment discovery
 
-Your assistant can find the project's Magento, Composer, PHP, and Docker command wrappers and use the appropriate project environment. This is useful when your Magento installation runs in containers.
+Your assistant can find the project's Magento, Composer, PHP, and Docker command wrappers and use the appropriate project environment. This is useful when your Magento installation runs in containers or remotely, provided the project has wrappers for that environment.
 
 > How should I run Magento CLI commands in this project?
 
