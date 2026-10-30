@@ -4,6 +4,7 @@
 ### [Inspections](https://github.com/magento/magento2-phpstorm-plugin/wiki/Inspections)
 ### [Code Completion/Reference Navigation](https://github.com/magento/magento2-phpstorm-plugin/wiki/Code-completion)
 ### [MCP](https://github.com/magento/magento2-phpstorm-plugin/wiki/MCP)
+#### [Suggested AGENTS.md instructions](https://github.com/magento/magento2-phpstorm-plugin/wiki/MCP#suggested-agentsmd-instructions)
 ### [Release and Security Notifications](https://github.com/magento/magento2-phpstorm-plugin/wiki/Release-and-Security-Notifications)
 ## [What's new](https://github.com/magento/magento2-phpstorm-plugin/wiki/What's-new)
 
