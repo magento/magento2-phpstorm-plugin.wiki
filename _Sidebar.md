@@ -3,6 +3,7 @@
 ### [Code Generation](https://github.com/magento/magento2-phpstorm-plugin/wiki/Code-generation)
 ### [Inspections](https://github.com/magento/magento2-phpstorm-plugin/wiki/Inspections)
 ### [Code Completion/Reference Navigation](https://github.com/magento/magento2-phpstorm-plugin/wiki/Code-completion)
+### [Project configuration and indexing](https://github.com/magento/magento2-phpstorm-plugin/wiki/Project-configuration-and-indexing)
 ### [MCP](https://github.com/magento/magento2-phpstorm-plugin/wiki/MCP)
 #### [Suggested AGENTS.md instructions](https://github.com/magento/magento2-phpstorm-plugin/wiki/MCP#suggested-agentsmd-instructions)
 ### [Release and Security Notifications](https://github.com/magento/magento2-phpstorm-plugin/wiki/Release-and-Security-Notifications)
