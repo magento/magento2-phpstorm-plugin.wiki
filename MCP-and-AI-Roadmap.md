@@ -2,6 +2,15 @@ Make AI-assisted Magento development more dependable and useful. Build on the ex
 
 Success means developers complete real tasks with fewer errors, less manual investigation, and less rework. The number of MCP tools is not a success measure.
 
+## Delivered in 2026.3.6
+
+- [#2774](https://github.com/magento/magento2-phpstorm-plugin/issues/2774): Configure the Magento project root and integration through MCP, with read-only status, validation and Settings synchronization. See [Project configuration and indexing](Project-configuration-and-indexing).
+- [#2775](https://github.com/magento/magento2-phpstorm-plugin/issues/2775): Preview and manage default-enabled IDE indexing exclusions through Settings or MCP. These are distinct from UCT scan exclusions. See [Project configuration and indexing](Project-configuration-and-indexing).
+- [#2777](https://github.com/magento/magento2-phpstorm-plugin/issues/2777): Discover DDEV CLI execution details and container-installed Magerun for AI-assisted workflows. See [MCP](MCP).
+- [#2791](https://github.com/magento/magento2-phpstorm-plugin/issues/2791): `magento_inspect` and `magento_scaffold` accept help calls without unrelated mode parameters. See [MCP](MCP).
+
+Project settings configuration does not provide the planned Magento configuration-override analysis below. DDEV discovery does not complete environment-change diagnostics.
+
 ## 1. Support existing features and improve reliability
 
 - [ ] Maintain existing MCP capabilities, assistant guidance, and documentation as the plugin, supported IDEs, and Magento environments evolve.
