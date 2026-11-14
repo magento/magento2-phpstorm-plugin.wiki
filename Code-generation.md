@@ -15,6 +15,10 @@ This should be useful for extension developers. When the project is created, the
 
 ![](./images/1-0-0/2-new-module-project.gif)
 
+### Plugin parameter handling
+
+When generating before, after, or around plugins, 2026.3.6 preserves associative-array defaults and default strings containing `=`. It also handles nullable scalar and scalar-union parameters without incorrectly importing scalar types as classes.
+
 ### Plugin for a class public method
 
 The action creates a plugin class method along with a plugin declaration record in di.xml in the scope of the specified module and area; a plugin class and di.xml are created if needed.
@@ -64,6 +68,8 @@ New observers can be created from the context menu. Just right-click on the even
 ### View Model with layout declaration
 
 Add a view model to a block or reference block from the context menu in editable Magento directories. For vendor code, first use **Mark Directory As Magento Code Root** on the directory.
+
+If the View Model injection action is missing and PhpStorm cannot locate its bundled `jsLanguageServicesImpl` resources, repair the IDE installation. In 2026.3.6 the action is hidden in this situation to avoid an action-update exception.
 
 ![](./images/2-0-0/inject-view-model-min.gif)
 
