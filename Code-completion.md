@@ -1,5 +1,11 @@
 ## Reference navigation / Code completion
 
+### Navigate to configuration
+
+With Magento integration enabled and PHP support available, open a PHP class or interface and click the XML gutter icon beside its declaration. The **Navigate to configuration** popup lists matching configuration references and their XML file paths. In 2026.3.6 results include references to the class, its proxies and factories, and static references, including files that do not contain the exact class name; classes whose names merely start with the selected name are excluded. Select a result to navigate to it.
+
+In XML class references, you can also navigate to PHP namespace segments, including segments with uppercase names.
+
 ### PHP completion for Magento, Hyvä, and Magewire
 
 Completion recognizes return types from Hyvä and Magewire view models, factories, checkout forms, evaluation types, and flash messages, as well as Magento validator, message, and unit-test object factories.
