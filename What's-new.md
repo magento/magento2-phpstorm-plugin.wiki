@@ -1,29 +1,43 @@
-## Unreleased — planned for 2026.3.5
+## 2026.3.6
 
-These changes are in the development branch and are **not included in 2026.3.4-p1**.
+[Release notes](https://github.com/magento/magento2-phpstorm-plugin/releases/tag/2026.3.6) · [Project configuration and indexing](Project-configuration-and-indexing) · [MCP](MCP) · [Inspections](Inspections) · [Code completion](Code-completion) · [Code generation](Code-generation)
 
-### Choose how far back update notifications look
+### New
 
-In Magento settings, **Published within** lets you choose **Month**, **Week**, **2 days**, or **12 hours** for release and security notifications. Use a shorter period when you check frequently, or a longer one when returning to a project after time away.
+- Configure the Magento root and integration state through MCP, and preview or manage indexing exclusions in settings or MCP. Runtime and generated-file exclusions are enabled by default; `generated/code` remains indexable. See [Project configuration and indexing](Project-configuration-and-indexing).
+- Discover DDEV environments for Magento CLI workflows, including Magerun installed inside the container. See [MCP](MCP).
 
-- The selection applies to both automatic and manual checks.
-- Automatic checks still run hourly; this setting changes the age of the publications shown, not the checking frequency.
-- Release and security notices begin with their publication age, making it easier to see how recent a finding is.
-- A tooltip explains the setting. Older advisories can still apply even when outside the selected period.
+### Compatibility and security
 
-### Other improvements
-
-- Generated admin edit forms gain **Save and Continue Edit**, so you can save a new entity and keep working on its edit page.
-- MCP assistants can discover installed **n98-magerun** commands and more reliably select the project's Magento CLI environment.
+- Plugin 2026.3.6 requires PhpStorm, WebStorm, or IntelliJ IDEA 2026.3 or later (minimum build `263.7307.114`). PHP-dependent features also require the JetBrains PHP plugin.
+- **Update and restart your IDE separately.** Updating this Magento plugin does not patch the IDE's host runtime, embedded browser, or `jetbrainsd`; the latter requires version 0.9.9728 or later. See the [release](https://github.com/magento/magento2-phpstorm-plugin/releases/tag/2026.3.6) and [JetBrains security advisory](https://blog.jetbrains.com/security/2026/10/compromised-emudhra-certificates-ides/) for details.
 
 ### Fixes
 
-- Generating a CLI command with quotes or backslashes in its description preserves the text and produces valid PHP.
-- Creating an admin menu without a parent produces valid Magento menu configuration.
-- MCP tools remain discoverable across supported 2026.2 and 2026.3 IDE versions.
-- Settings links and input hints are updated for 2026.3 IDE compatibility.
+- Inspections run on writable project files in `app/code`, `app/design`, `lib/web`, and marked Magento content roots despite Reader Mode. Stored skip-inspection levels on these files are reset once per project and when a root is marked. Content-root marking on Windows, the `app/design` icon and path boundary checks are also corrected. See [Inspections](Inspections).
+- Navigation to configuration includes exact class references, proxies, factories, and static references; XML navigation recognizes uppercase PHP namespace segments. See [Code completion](Code-completion).
+- Plugin generation preserves array defaults and strings containing `=`, and handles nullable scalar and scalar-union parameters. The View Model action hides safely if bundled IDE resources are missing; repair the IDE installation in that case. See [Code generation](Code-generation).
+- `di.xml` class inspection correctly distinguishes actual class names containing `Factory` from generated factories. Module highlighting avoids an index-storage error.
+- Upgrade Compatibility Tool preparation works while indexing and resolves inherited deprecations from the prepared release; interface method calls are reported once against the receiver interface. See the [UCT roadmap](UCT-Roadmap).
+- `magento_inspect` and `magento_scaffold` accept help requests without parameters their help mode does not use.
 
-[Development changelog](https://github.com/magento/magento2-phpstorm-plugin/blob/5.4.0-develop/CHANGELOG.md)
+## 2026.3.5
+
+[Release notes](https://github.com/magento/magento2-phpstorm-plugin/releases/tag/2026.3.5) · [MCP](MCP) · [UCT roadmap](UCT-Roadmap)
+
+### New and improved
+
+- In WebStorm, virtual types support completion and navigation, plugin and observer declarations have inspections, and XML events have completion. The shared `magento_inspect` queries can find modules, DI configuration, observers, layouts, UI components, and ACL/menu entries without the PHP plugin.
+- The Upgrade Compatibility Tool can prepare missing current and target release data. Its **Exclude Paths** setting skips selected paths in its built-in report, editor inspections, and MCP compatibility analysis. These scan exclusions are separate from IDE indexing exclusions. Enabling UCT also enables its inspections in a project-specific inspection profile; editor inspections use the same release data as the report and MCP analysis.
+- MCP CLI discovery selects project wrappers deterministically. `magento_magerun` discovers installed commands and prepares native MCP configuration. DDEV support was added later, in 2026.3.6.
+- Generated admin edit forms include **Save and Continue Edit**.
+- In Magento settings, **Published within** selects Month, Week, 2 days, or 12 hours for release and security notifications. This applies to manual and automatic checks; automatic checks still run hourly. Notices show publication age. Older advisories can still apply outside the selected window.
+
+### Fixes and compatibility
+
+- PHP constants used in `di.xml` constant arguments and array items are no longer marked unused. UCT handles real classes and members ending in `Factory` without mistaking them for generated factories or proxies.
+- Generated CLI descriptions preserve quotes and backslashes; generated admin menus omit an empty parent and entity scaffolds use entity-specific ACL and menu identifiers. View Model scaffolding no longer performs a slow operation on the UI thread.
+- MCP tool discovery and settings controls were updated for supported IDE versions, including 2026.3.
 
 ## 2026.3.4-p1 — better recognition of Cloud security fixes
 
