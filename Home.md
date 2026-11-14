@@ -1,7 +1,13 @@
-## This is a PhpStorm IDE plugin for a better Magento 2 development workflow.
+## Magento 2 and Adobe Commerce development in JetBrains IDEs
 
-The PHPStorm plugin is a tool created by the community to optimize routine coding operations and improve the Adobe Commerce development experience. The plugin is compatible with PhpStorm and IntelliJ IDEA Ultimate. Non-PHP JetBrains IDEs, such as WebStorm and PyCharm, are also supported with limited capabilities for PHP-independent Magento features. The functionality includes Adobe Commerce specific code generation shortcuts, code inspections, autocomplete functionality for configuration files, MFTF tests, and RequireJS.
+The community plugin improves the Adobe Commerce development workflow with code generation, inspections, completion, navigation, testing and MCP tools. Support varies by IDE and installed plugins: PHP-dependent features require the JetBrains PHP plugin, while shared Magento configuration, indexing, CLI discovery and selected XML-based tools also work without it. See [Main features](Main-features) and [MCP](MCP).
 
-The PHPStorm plugin includes shortcuts for Functional Testing, Require JS mapping, GraphQL, Plugin declaration inspection, code generation, and many more.
+## Requirements and upgrade
+
+[Plugin 2026.3.6](https://github.com/magento/magento2-phpstorm-plugin/releases/tag/2026.3.6) requires the 2026.3 IDE line or later (minimum build `263.7307.114`). Availability in a supported IDE does not imply all PHP-dependent features are available without the PHP plugin.
+
+Update **and restart your IDE separately** for the security updates described in the [release](https://github.com/magento/magento2-phpstorm-plugin/releases/tag/2026.3.6). Updating this Magento plugin does not patch the IDE host runtime, embedded browser, or jetbrainsd service.
+
+Configure your project in Settings or through MCP; see [Project configuration and indexing](Project-configuration-and-indexing). For release details see [What's new](What's-new), and for planned work see [Future work](Future-work).
 
 ## [More info about features](https://github.com/magento/magento2-phpstorm-plugin/wiki/Main-features)
