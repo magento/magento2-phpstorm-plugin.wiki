@@ -1,5 +1,11 @@
 ## Inspections
 
+### Inspections in editable Magento directories
+
+Magento source directories such as `app/code`, `app/design`, and `lib/web`, as well as directories explicitly marked as Magento content roots, can be indexed as library content. In 2026.3.6, inspections run for writable non-PHP files in those directories when inside project content, even if Reader Mode previously skipped them. The plugin resets a stored skip-inspections level on writable files in those directories once per project, including manually set levels, and also resets it when a directory is marked as a Magento content root. You can then set your preferred inspection level again.
+
+The `di.xml` type inspection checks real class names containing `Factory` in a class name or namespace correctly. It does not treat a missing class as present merely because removing `Factory` from the middle matches another class.
+
 ### Plugin inspection in the scope of PHP class
 
 Inspection highlights the following cases:
