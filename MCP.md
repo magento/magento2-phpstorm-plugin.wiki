@@ -14,7 +14,7 @@ Open `Settings | Tools | MCP Server`, enable `Enable MCP Server`, and confirm th
 
 ## 2. Check exposed Magento tools
 
-Open `Settings | Tools | MCP Server | Exposed Tools` and enable the tools you need. Shared tools include `get_magento_root_path`, `configure_magento_project`, `get_magento_indexing_exclusions`, `configure_magento_indexing_exclusions`, `describe_magento_cli_environment`, `magento_magerun`, and `magento_inspect`. With the JetBrains PHP plugin, `magento_scaffold` and `magento_compatibility` are also available. Availability depends on plugin version, IDE, and installed plugins.
+Open `Settings | Tools | MCP Server | Exposed Tools` and enable the tools you need. Shared tools include `get_magento_root_path`, `configure_magento_project`, `get_magento_indexing_exclusions`, `configure_magento_indexing_exclusions`, `describe_magento_cli_environment`, `magento_magerun`, and `magento_inspect`. With the JetBrains PHP plugin, `magento_scaffold` and `magento_compatibility` are also available. Since 2026.3.6-p1, `magento_intelligence` helps discover Magento tools available in the current session, and `magento_skills` reports and installs bundled skills. Tool availability depends on plugin version, IDE, exposed-tool settings, and installed plugins.
 
 ## 3. Connect your assistant
 
@@ -126,6 +126,9 @@ By default, the workflow focuses on issues introduced by the upgrade. Specify a 
 Magento settings include an `Agent skills` section with buttons for installing or updating bundled skills:
 
 - `magento-scaffold` for code generation workflows.
-- `magento-inspect` for project lookup, CLI and magerun discovery, and compatibility analysis. Update this skill in Magento settings to get the latest workflows.
+- `magento-inspect` for project lookup and analysis workflows.
+- `magento-magerun` for n98-magerun2 discovery and usage workflows (since 2026.3.6-p1).
 
-Skills can be installed into the project skill folder or supported agent-specific skill folders, then customized for project-specific prompts, commands, and delivery conventions.
+In 2026.3.6-p1, ask the assistant to use `magento_skills` to check status or install selected bundled skills. Status is read-only; installation requires an explicit nonempty skills list. Supported targets, relative to the IDE project root, are `project` (`skills/`), `agents` (`.agents/skills/`), `codex` (`.codex/skills/`), and `claude` (`.claude/skills/`). Existing customized skills are preserved by default; overwriting requires an explicit choice. The tool can suggest instructions or links for `AGENTS.md` but does not edit it. Installation is available without PHP support, before Magento integration is configured, and during indexing; the `magento-scaffold` workflow itself requires the PHP plugin.
+
+Bundled skills may also be exposed directly to compatible IDE agents depending on the IDE build and agent skill policy. Check the current session rather than assuming that a skill or tool is available. See the [2026.3.6-p1 release](https://github.com/magento/magento2-phpstorm-plugin/releases/tag/2026.3.6-p1).
