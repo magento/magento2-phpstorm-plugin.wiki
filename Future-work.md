@@ -17,6 +17,8 @@ Make existing AI-assisted workflows more reliable, and extend them through conti
 
 Planned: [environment-change diagnostic checklist](https://github.com/magento/magento2-phpstorm-plugin/wiki/MCP-and-AI-Roadmap#planned-environment-change-diagnostics) to establish dependency, database, and Cloud-patch state first during AI bug discovery, before speculative fixes.
 
+Research: [JetBrains Headless Code Engine adaptation](https://github.com/magento/magento2-phpstorm-plugin/wiki/MCP-and-AI-Roadmap#research-jetbrains-headless-code-engine-adaptation) for Magento analysis without an open desktop IDE. A local prototype demonstrated MCP tool execution, DI/observer queries, and live updates in the actual engine. The roadmap records the complete candidate inventory, implementation sequence, and unresolved index, settings, inspection, language-service, and deployment requirements; this is not released HCE support.
+
 ## Upgrade Compatibility Tool (UCT)
 
 Prioritize trustworthy upgrade findings and reliable analysis, then improve scan scope and method-signature checks. Research GraphQL compatibility after validating concrete needs. The roadmap includes an importance assessment of current issues, evidence gaps, and acceptance criteria.
