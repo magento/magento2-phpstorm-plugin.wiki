@@ -1,3 +1,11 @@
+## 2026.3.6-p1 — MCP discovery and agent skills
+
+[Release notes](https://github.com/magento/magento2-phpstorm-plugin/releases/tag/2026.3.6-p1) · [MCP guide](MCP#bundled-agent-skills)
+
+- Discover the Magento tools available in the current session with `magento_intelligence`, and check or install selected bundled skills with `magento_skills`.
+- Use the new `magento-magerun` skill alongside `magento-inspect` and `magento-scaffold`. Install to supported project or agent folders; existing customized skills are preserved by default. The tool can suggest `AGENTS.md` links without editing the file.
+- Find setup tools when Magento support is disabled or the root has not yet been configured. Magerun discovery also accepts commands beginning with an underscore.
+
 ## 2026.3.6
 
 [Release notes](https://github.com/magento/magento2-phpstorm-plugin/releases/tag/2026.3.6) · [Project configuration and indexing](Project-configuration-and-indexing) · [MCP](MCP) · [Inspections](Inspections) · [Code completion](Code-completion) · [Code generation](Code-generation)
