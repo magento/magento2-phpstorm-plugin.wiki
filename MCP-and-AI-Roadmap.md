@@ -2,6 +2,11 @@ Make AI-assisted Magento development more dependable and useful. Build on the ex
 
 Success means developers complete real tasks with fewer errors, less manual investigation, and less rework. The number of MCP tools is not a success measure.
 
+## Delivered in 2026.3.6-p1
+
+- Added `magento_intelligence` for session-specific tool discovery and `magento_skills` for status and explicit installation of bundled skills. The new `magento-magerun` skill joins `magento-inspect` and `magento-scaffold`. Existing customized skills are preserved by default. See the [MCP guide](MCP#bundled-agent-skills) and [release notes](https://github.com/magento/magento2-phpstorm-plugin/releases/tag/2026.3.6-p1).
+- Improved discovery of project setup tools before Magento support and root configuration are ready, and allowed underscore-prefixed Magerun commands.
+
 ## Delivered in 2026.3.6
 
 - [#2774](https://github.com/magento/magento2-phpstorm-plugin/issues/2774): Configure the Magento project root and integration through MCP, with read-only status, validation and Settings synchronization. See [Project configuration and indexing](Project-configuration-and-indexing).
